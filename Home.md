@@ -4,6 +4,6 @@ Here you will find documentation and other resources to help you build and confi
 
 # Documentation
 * [**Stuff You'll Need**](https://github.com/clough42/electronic-leadscrew/wiki/Stuff-You'll-Need) to assemble the Electronic Leadscrew
-* [**Wiring it All Together**](https://github.com/clough42/electronic-leadscrew/wiki/Wiring-It-All-Together)
+* [**Wiring Everything Together**](https://github.com/clough42/electronic-leadscrew/wiki/Wiring-Everything-Together)
 * Programming the firmware
 * Troubleshooting
