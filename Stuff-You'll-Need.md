@@ -11,7 +11,7 @@ Every installation uses these same parts, regardless of the lathe size, make and
 | 5VDC Power Supply | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/WallWart.jpg]] | 5VDC >1A power supply for controller <br> 5.5mm/2.1mm barrel connector center positive | eBay |
 
 # Lathe-Specific Parts
-These parts need to be chosen based on the lathe being converted.  The parts listed here are the ones I chose for my Grizzly G0602 benchtop 10x22" lathe.  You may need different components to provide the torque required for your lathe.
+These parts need to be chosen based on the lathe being converted.  **The parts listed here are the ones I chose for my Grizzly G0602 benchtop 10x22" lathe.**  You may need different components to provide the torque required for your lathe.
 
 | Part | Image | Notes | Sources |
 | ---- | :---: | ----- | ------- |
