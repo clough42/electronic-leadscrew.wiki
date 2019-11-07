@@ -8,7 +8,7 @@ Every installation uses these same parts, regardless of the lathe size, make and
 | TI LaunchXL-F280049C | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/LaunchPad.jpg]] | Microcontroller that runs the firmware | [Digi-Key](https://www.mouser.com/ProductDetail/Texas-Instruments/LAUNCHXL-F280049C?qs=%2Fha2pyFaduiQ7Z42YDZKD96PoKz5TP7aLzxYK7CP6c0N%252Bf5dH6BILNp2ihENIs9t) <br> [Mouser](https://www.mouser.com/ProductDetail/Texas-Instruments/LAUNCHXL-F280049C?qs=%2Fha2pyFaduiQ7Z42YDZKD96PoKz5TP7aLzxYK7CP6c0N%252Bf5dH6BILNp2ihENIs9t) |
 | ELS Boost Interface Board | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/ELSBoost.jpg]] | Interface board for connecting everything | [clough42.com](http://clough42.com/product/electronic-leadscrew-interface-pc-board/) <br> [eBay*](https://ebay.to/2WuLa7m)|
 | LED&KEY PC Board | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/LEDandKEY.jpg]] | Display and control panel | [eBay*](https://ebay.to/2RvCCxR)|
-| 5VDC Power Supply | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/WallWart.jpg]] | 5VDC >1A power supply for controller <br> 5.5mm/2.1mm barrel connector center positive |   |
+| 5VDC Power Supply | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/WallWart.jpg]] | 5VDC >1A power supply for controller <br> 5.5mm/2.1mm barrel connector center positive | [eBay*](https://ebay.to/2PVfs2e)  |
 
 _*These are affiliate links.  When you click one of these links and make a purchase, it helps to support projects like this one._
 
