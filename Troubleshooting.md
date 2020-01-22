@@ -33,3 +33,7 @@ Desoldering tip: If you grab the pins with needle-nose pliers, you can heat up t
 ### The power and settings buttons don't seem to do anything
 
 Correct.  These are for future expansion.  The power button will eventually turn off the display and disable the stepper output.  The settings button will provide access to configuration items through the UI instead of configuring them in the Configuration.h file.  None of this is implemented yet.
+
+### Something is wrong with J12 on my LaunchPad; can I use J13 instead?
+
+Yes.  There is now a #define in Configuration.h to use J13 instead of J12.  If the problem with your board is mechanical (broken pin, lifted trace) this may help you.  If you damaged the input electrically, this will probably affect both ports, since they use the same voltage converter chip.
