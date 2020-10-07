@@ -1,6 +1,6 @@
 This page describes how to wire the components of the Electronic Leadscrew together.  Since this is a DIY project, different people will choose to do it in different ways, using different cable and connector systems.  This page describes the connections and gives some hints and suggestions.
 
-**This page assumes you are using an official Clough42 ELS Boost interface PC board.**  If you aren't you will need to provide level conversion, optocoupler driver, 3.3VDC power, EEPROM and other circuitry.  You cannot connect any of the hardware (except the encoder) directly to the LaunchPad board.  Connecting 5V logic directly to the LaunchPad pins will destroy it.
+**This page assumes you are using an official [Clough42 ELS Boost interface PC board](https://ebay.to/2WuLa7m).**  If you aren't you will need to provide level conversion, optocoupler driver, 3.3VDC power, EEPROM and other circuitry.  You cannot connect any of the hardware (except the encoder) directly to the LaunchPad board.  Connecting 5V logic directly to the LaunchPad pins will destroy it.
 
 # Getting the Parts
 Before you begin, you will need to acquire the parts.  For information on the parts you will need and where to acquire them, look here:
