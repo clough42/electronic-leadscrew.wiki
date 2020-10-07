@@ -10,8 +10,7 @@ This happens when the firmware reads phantom button presses.  This is usually ca
 - Keep the control panel cable as short as possible.
 - Keep the control panel cable as far away from power wiring as possible.  This includes wiring for the lathe motor and wiring for the stepper or servo.
 - Keep the logic ground for the 5V circuitry separate from the power ground for the stepper or servo motor.  The driver should have optical isolators in it, so connecting the 5V ground and the 12/24/36/48/72V ground for the motor isn't necessary and can only cause trouble.
-
-**Make sure you are running the latest firmware.**  Release 1.2.00 adds aggressive validation and filtering code to try to actively detect and ignore erroneous button reads.  Keep in mind that this code may mask electrical problems in your installation, so you should still try to make your electrical setup as reliable as you can.
+- **Make sure you are running the latest firmware.**  Release 1.2.00 adds aggressive validation and filtering code to try to actively detect and ignore erroneous button reads.  Keep in mind that this code may mask electrical problems in your installation, so you should still try to make your electrical setup as reliable as you can.
 
 ### The buttons on the control panel don't work
 
@@ -21,11 +20,17 @@ There is a setting in Configuration.h to disable **all** buttons when the lathe 
 
 Also, keep in mind that the second button from the right on the LED&KEY board is not used.  It sits between the + and - buttons, so it normally cannot be pressed, and it isn't programmed to do anything.
 
-### My hybrid stepper motor doesn't turn
+### My hybrid stepper motor from Automation Technologies doesn't turn
 
 Make sure you're using the extension cable that came with the motor.
 
 The hybrid stepper motor and driver from Automation Technologies comes with an extension cable for the motor encoder.  This is not a straight-through-wired cable; it is an adapter from the pinout of the motor encoder to the pinout expected by the driver.  If you plug the encoder directly into the driver, it will not work. The motor may click.  It might take one step and stop.  The driver may trip and flash an error code.  The solution is to use the extension cable or make your own with the same pinout.
+
+### My stepper or servo doesn't do anything or is intermittent ###
+
+If you're using one of the Clough42 ELS boost boards, look carefully at the screw terminals.  The terminals arrive from the factory already tightened in the fully closed position.  To use the terminal, you must first turn the screw counterclockwise to fully open the connector.  This lowers the clamping bar to the bottom of the opening.  Insert the screw above the metal bar.  Turn the screw clockwise to raise the bar and clamp the wire.
+
+It is possible to insert the wire below the bar and turn counterclockwise to pinch the wire against the bottom of the connector, but the wire does not make reliable electrical contact in this position.
 
 ### My leadscrew isn't turning at the right ratio or my threads are the wrong pitch
 
