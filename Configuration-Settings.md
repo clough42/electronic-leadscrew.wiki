@@ -75,7 +75,7 @@ Uncomment this line if you really want to use integral math instead.
 
 
 ## Hardware
-When the project was young, there was a v1 of the interface PC board that used a different EEPROM chip.  This setting allows you to reconfigure the firmware to use this old hardware.  This will only apply to people who built their own circuit boards.  The v2 boards were never offered for sale.  If you purchased a board, you have V2.  The version number is silkscreened on the top of the board if you want to be sure.
+When the project was young, there was a v1 of the interface PC board that used a different EEPROM chip.  This setting allows you to reconfigure the firmware to use this old hardware.  This will only apply to people who built their own circuit boards.  The V1 boards were never offered for sale.  If you purchased a board from Clough42, you have V2.  The version number is silkscreened on the top of the board if you want to be sure.
 
 `#define HARDWARE_VERSION 2`
 
