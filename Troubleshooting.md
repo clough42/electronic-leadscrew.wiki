@@ -56,7 +56,7 @@ Desoldering tip: If you grab the pins with needle-nose pliers, you can heat up t
 
 ### The power and settings buttons don't seem to do anything
 
-Correct.  These are for future expansion.  The power button will eventually turn off the display and disable the stepper output.  The settings button will provide access to configuration items through the UI instead of configuring them in the Configuration.h file.  None of this is implemented yet.
+[Update to the latest firmware](https://github.com/clough42/electronic-leadscrew/releases).  As of version 1.3.01, the power button now turns off the display and disables the stepper or servo.  The settings button is not yet active. 
 
 ### Something is wrong with J12 on my LaunchPad; can I use J13 instead?
 
