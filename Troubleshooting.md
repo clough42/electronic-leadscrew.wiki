@@ -6,11 +6,11 @@ Having trouble with your Electronic Leadscrew?  Here are some common problems an
 
 This happens when the firmware reads phantom button presses.  This is usually caused by electrical noise or a loose connection between the LaunchPad and the control panel.  The better you can make your electrical installation, the more reliable it will be.  Here are some suggestions:
 
+- **Make sure you are running the latest firmware.**  Release 1.2.00 added aggressive validation and filtering code to try to actively detect and ignore erroneous button reads.  Keep in mind that this code may mask electrical problems in your installation, so you should still try to make your electrical setup as reliable as you can.
 - Make sure all of the connections are tight and making good contact.  Try wiggling the connectors to see if it causes the issue.
 - Keep the control panel cable as short as possible.
 - Keep the control panel cable as far away from power wiring as possible.  This includes wiring for the lathe motor and wiring for the stepper or servo.
 - Keep the logic ground for the 5V circuitry separate from the power ground for the stepper or servo motor.  The driver should have optical isolators in it, so connecting the 5V ground and the 12/24/36/48/72V ground for the motor isn't necessary and can only cause trouble.
-- **Make sure you are running the latest firmware.**  Release 1.2.00 adds aggressive validation and filtering code to try to actively detect and ignore erroneous button reads.  Keep in mind that this code may mask electrical problems in your installation, so you should still try to make your electrical setup as reliable as you can.
 
 ### The buttons on the control panel don't work
 
