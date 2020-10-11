@@ -6,4 +6,6 @@ If all of the joints look good, use a multimeter to check that you have good con
 
 The control panel PCB has a five-pin connector that must be removed and replaced on the back side of the board.  You can check to be sure the new connector is making good contact by probing between each connector pin and the indicated locations on the PCB.  Try to touch only the tip of the pin to be sure you're testing the pin for contact and not the solder joint.
 
+For example, the meter should beep if you probe the pin labeled VCC and the top of the surface mount capacitor labeled VCC in the below picture.
+
 ![Control Panel PCB](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/Continuity/LEDandKEY-Continuity.jpg)
