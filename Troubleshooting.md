@@ -64,8 +64,6 @@ Desoldering tip: If you grab the pins with needle-nose pliers, you can heat up t
 
 [Update to the latest firmware](https://github.com/clough42/electronic-leadscrew/releases).  As of version 1.3.01, the power button now turns off the display and disables the stepper or servo.  The settings button is not yet active.
 
-If the lathe is stopped and it still isn't working, try [**checking the contiunity of your connections**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks).
-
 ### Something is wrong with J12 on my LaunchPad; can I use J13 instead?
 
 Yes.  There is now a #define in Configuration.h to use J13 instead of J12.  If the problem with your board is mechanical (broken pin, lifted trace) this may help you.  If you damaged the input electrically, this will probably affect both ports, since they use the same voltage converter chip.
