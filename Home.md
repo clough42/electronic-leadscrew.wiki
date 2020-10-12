@@ -10,3 +10,4 @@ Here you will find documentation and other resources to help you build and confi
 * [**Programming the Microcontroller**](https://github.com/clough42/electronic-leadscrew/wiki/Programming-The-Microcontroller)
 * [**Configuration Settings**](https://github.com/clough42/electronic-leadscrew/wiki/Configuration-Settings)
 * [**Troubleshooting**](https://github.com/clough42/electronic-leadscrew/wiki/Troubleshooting)
+* [**Connection Continuity Testing**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks)
