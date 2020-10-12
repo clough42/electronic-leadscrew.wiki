@@ -34,3 +34,4 @@ This diagram shows how all of the components are wired together.  This is for il
 * The encoder usually five wires, plus a shield.  Check the markings on the LaunchPad board to determine the correct pins for 5V power, ground, A, B and I (index) wires.  Connect the shield to a chassis ground, if practical.
 * Note that the Step/Direction/Enable lines to the stepper or servo driver are common-positive.  The interface board provides only one + output.  This needs to be connected to the positive terminals for all three inputs at the driver.
 
+If you're having trouble, try [**checking the contiunity of your connections**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks).
