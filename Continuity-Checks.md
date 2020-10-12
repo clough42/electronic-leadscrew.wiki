@@ -9,3 +9,37 @@ The control panel PCB has a five-pin connector that must be removed and replaced
 For example, the meter should beep if you probe the pin labeled `VCC` on the PCB silkscreen and the solder joint on the component indicated `VCC` in the picture.
 
 ![Control Panel PCB](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/Continuity/LEDandKEY-Continuity.jpg)
+
+# ELS Boost Interface Board
+
+The ELS Boost interface board has many connections on it, so I have broken up the connections into several groups.  In each of the below images, the lines indicate where there should be continuity.  If you probe the indicated locations and don't get a beep from your meter, you may have a bad solder joint.
+
+**For the servo connector**, it's best to plug in the mating screw terminal and **probe the screw** to test for continuity.
+
+## Power Pins
+
+The first thing to check is the power connections.  +5V power should be connected to both the stepper/servo connector and the control panel connector.
+
+![ELS Boost Power Connections](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/Continuity/ELSBoost-Power-Continuity.jpg)
+
+## Output Pins
+
+The output pin connections are shown below.  You should have continuity from the top pin of each transistor to the corresponding output pin as shown.  You can probe the pins directly.  For the servo connector, you can insert the screw terminals and probe on the screw heads.
+
+![ELS Boost Output Connections](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/Continuity/ELSBoost-Output-Continuity.jpg)
+
+## Input Pins
+
+The connections for all of the input pins are shown below.  For the pins that connect to the LaunchPad, try to probe directly on the tip of the pin to make sure you're testing that the pin is connected, and not just the solder at the base of the connection.
+
+![ELS Boost Input Connections 1](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/Continuity/ELSBoost-Input-Continuity-1.jpg)
+
+![ELS Boost Input Connections 2](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/Continuity/ELSBoost-Input-Continuity-2.jpg)
+
+# Testing Your Cables
+
+If all of the above connections test good, the next step is to test your cables.  The best way to be sure your cables are making good connection is to connect all of the PC boards together and test end-to-end.  Use the diagrams above and the silkscreened labels on the board to check that you have connectivity from board-to-board.
+
+For example: you previously checked that the top pin on transistor `Q3` is connected to the `DIO` pin.  With the ELS board connected to the control panel board, test that the same pin of `Q1` has continuity all the way to the pad labeled `DIO` pad shown on the diagram of the control panel board, above.
+
+If all of the connections test good, your cabling and solder joints are probably not your issue.
