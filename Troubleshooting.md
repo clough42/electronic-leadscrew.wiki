@@ -20,17 +20,23 @@ There is a setting in Configuration.h to disable **all** buttons when the lathe 
 
 Also, keep in mind that the second button from the right on the LED&KEY board is not used.  It sits between the + and - buttons, so it normally cannot be pressed, and it isn't programmed to do anything.
 
+If your buttons still aren't working right, try [**checking the contiunity of your connections**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks).
+
 ### My hybrid stepper motor from Automation Technologies doesn't turn
 
 Make sure you're using the extension cable that came with the motor.
 
 The hybrid stepper motor and driver from Automation Technologies comes with an extension cable for the motor encoder.  This is not a straight-through-wired cable; it is an adapter from the pinout of the motor encoder to the pinout expected by the driver.  If you plug the encoder directly into the driver, it will not work. The motor may click.  It might take one step and stop.  The driver may trip and flash an error code.  The solution is to use the extension cable or make your own with the same pinout.
 
+You can also try [**checking the contiunity of your connections**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks).
+
 ### My stepper or servo doesn't do anything or is intermittent ###
 
 If you're using one of the Clough42 ELS boost boards, look carefully at the screw terminals.  The terminals arrive from the factory already tightened in the fully closed position.  To use the terminal, you must first turn the screw counterclockwise to fully open the connector.  This lowers the clamping bar to the bottom of the opening.  Insert the screw above the metal bar.  Turn the screw clockwise to raise the bar and clamp the wire.
 
 It is possible to insert the wire below the bar and turn counterclockwise to pinch the wire against the bottom of the connector, but the wire does not make reliable electrical contact in this position.
+
+If the screw terminals look okay, try [**checking the contiunity of your connections**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks).
 
 ### My leadscrew isn't turning at the right ratio or my threads are the wrong pitch
 
@@ -56,7 +62,9 @@ Desoldering tip: If you grab the pins with needle-nose pliers, you can heat up t
 
 ### The power and settings buttons don't seem to do anything
 
-[Update to the latest firmware](https://github.com/clough42/electronic-leadscrew/releases).  As of version 1.3.01, the power button now turns off the display and disables the stepper or servo.  The settings button is not yet active. 
+[Update to the latest firmware](https://github.com/clough42/electronic-leadscrew/releases).  As of version 1.3.01, the power button now turns off the display and disables the stepper or servo.  The settings button is not yet active.
+
+If the lathe is stopped and it still isn't working, try [**checking the contiunity of your connections**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks).
 
 ### Something is wrong with J12 on my LaunchPad; can I use J13 instead?
 
