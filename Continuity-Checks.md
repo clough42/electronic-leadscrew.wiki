@@ -2,6 +2,8 @@ The interface PC boards sold by Clough42 come with connectors that must be solde
 
 If all of the joints look good, use a multimeter to check that you have good continuity.  Most multimeters have a continuity mode in which it beeps when the probes are touched together.  You can use this mode with the diagrams below to verify the the pins are actually making good connection to the circuits on the board.
 
+**DISCONNECT ALL POWER AND UNPLUG the LAUNCHPAD BOARD BEFORE PERFORMING THESE CHECKS**
+
 # Control Panel PCB (LED&KEY)
 
 The control panel PCB has a five-pin connector that must be removed and replaced on the back side of the board.  You can check to be sure the new connector is making good contact by probing between each connector pin and the indicated locations on the PCB.  Try to touch only the tip of the pin to be sure you're testing the pin for contact and not the solder joint.
@@ -40,6 +42,6 @@ The connections for all of the input pins are shown below.  For the pins that co
 
 If all of the above connections test good, the next step is to test your cables.  The best way to be sure your cables are making good connection is to connect all of the PC boards together and test end-to-end.  Use the diagrams above and the silkscreened labels on the board to check that you have connectivity from board-to-board.
 
-For example: you previously checked that the top pin on transistor `Q3` is connected to the `DIO` pin.  With the ELS board connected to the control panel board, test that the same pin of `Q1` has continuity all the way to the pad labeled `DIO` pad shown on the diagram of the control panel board, above.
+For example: you previously checked that the top pin on transistor `Q3` is connected to the `DIO` pin.  With the ELS board connected to the control panel board, test that the same pin of `Q3` has continuity all the way to the pad labeled `DIO` on the control panel board, as indicated in the image above.
 
 If all of the connections test good, your cabling and solder joints are probably not your issue.
