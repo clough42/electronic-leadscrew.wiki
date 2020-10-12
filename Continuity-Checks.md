@@ -2,7 +2,7 @@ The interface PC boards sold by Clough42 come with connectors that must be solde
 
 If all of the joints look good, use a multimeter to check that you have good continuity.  Most multimeters have a continuity mode in which it beeps when the probes are touched together.  You can use this mode with the diagrams below to verify the the pins are actually making good connection to the circuits on the board.
 
-**DISCONNECT ALL POWER AND UNPLUG the LAUNCHPAD BOARD BEFORE PERFORMING THESE CHECKS**
+### WARNING: Disconnect all power and unplug the LaunchPad board before performing these checks!
 
 # Control Panel PCB (LED&KEY)
 
