@@ -31,7 +31,7 @@ This diagram shows how all of the components are wired together.  This is for il
 * **Keep the display cable as short as possible.**  This display board uses a bidirectional, open-drain SPI protocol.  Long cables have higher capacitance and can cause prevent proper communication.  If the display is blank, behaves erratically, or the buttons do not work, check your wiring first, and then try a shorter cable.
 * **Keep the high-voltage and low-voltage parts of the system as far apart as practical.**  Don't run the encoder, display, or DC power wires in a bundle with the stepper or servo power wires.  Shielded cable is a good idea, but keeping the cables apart will help more.
 * **If you use shielded cable, connect the shield to a chassis earth ground at one end only.**  Don't connect this to the logic ground or the motor power ground.  Keep it separate and connect it at only one end.
-* The encoder usually five wires, plus a shield.  Check the markings on the LaunchPad board to determine the correct pins for 5V power, ground, A, B and I (index) wires.  Connect the shield to a chassis ground, if practical.
+* The encoder usually has five wires, plus a shield.  Check the markings on the LaunchPad board to determine the correct pins for 5V power, ground, A, B and I (index) wires.  Connect the shield to a chassis ground, if practical.
 * Note that the Step/Direction/Enable lines to the stepper or servo driver are common-positive.  The interface board provides only one + output.  This needs to be connected to the positive terminals for all three inputs at the driver.
 
-If you're having trouble, try [**checking the contiunity of your connections**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks).
+If you're having trouble, try [**checking the continuity of your connections**](https://github.com/clough42/electronic-leadscrew/wiki/Continuity-Checks).
