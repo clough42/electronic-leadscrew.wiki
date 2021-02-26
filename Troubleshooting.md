@@ -64,6 +64,25 @@ Desoldering tip: If you grab the pins with needle-nose pliers, you can heat up t
 
 [Update to the latest firmware](https://github.com/clough42/electronic-leadscrew/releases).  As of version 1.3.01, the power button now turns off the display and disables the stepper or servo.  The settings button is not yet active.
 
+### My leadscrew keeps running when I stop the spindle
+
+[Update to the latest firmware](https://github.com/clough42/electronic-leadscrew/releases).  The ELS is limited to an output step rate of 100KHz (100,000 steps/second).  If you configure your lathe with a large number of steps per leadscrew revolution, set a very high feed rate or coarse thread, and then run the lathe at high speeds, it is possible to exceed this rate.  If that happens, the ELS can get behind and then output the missed steps after the machine stops, in an attempt to catch up to where it thinks it should be.  As of version 1.4.00, the ELS firmware detects if this condition occurs and automatically stops the leadscrew, disables the motor, and displays the message "too fast - reset."  If this occurs, stop the lathe and turn the ELS off and on with the power button.
+
+If you hit this limitation, see below for some suggestions.
+
+### The ELS stops suddenly and displays "Too Fast - Reset" on the display
+
+The ELS is limited to an output step rate of 100KHz (100,000 steps/second).  If you configure your lathe with a large number of steps per leadscrew revolution, set a very high feed rate or coarse thread, and then run the lathe at high speeds, it is possible to exceed this rate.  If that happens, the ELS can get behind and then output the missed steps after the machine stops, in an attempt to catch up to where it thinks it should be.  As of version 1.4.00, the ELS firmware detects if this condition occurs and automatically stops the leadscrew, disables the motor, and displays the message "too fast - reset."  If this occurs, stop the lathe and turn the ELS off and on with the power button.
+
+If you hit this limitation, here are some things you can do to reduce the required step rate:
+
+* Reduce the microstep setting on your stepper driver
+* Reduce the resolution of your servo driver
+* Reduce the drive reduction between the motor and the leadscrew
+
+You will need to also edit Configuration.h to update your configuration to match.  All of these will reduce the number of steps the ELS has to output.  For example, if you are using 16X microstepping and the ELS needs to output steps at 150KHz, reducing to 8x microstepping will reduce this rate to 75KHz, which it should handle easily.
+
+
 ### Something is wrong with J12 on my LaunchPad; can I use J13 instead?
 
 Yes.  There is now a #define in Configuration.h to use J13 instead of J12.  If the problem with your board is mechanical (broken pin, lifted trace) this may help you.  If you damaged the input electrically, this will probably affect both ports, since they use the same voltage converter chip.
