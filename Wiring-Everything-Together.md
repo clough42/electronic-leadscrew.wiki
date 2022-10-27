@@ -27,8 +27,8 @@ This diagram shows how all of the components are wired together.  This is for il
 (click to enlarge)](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/WiringDiagram.JPG)
 
 ## Wiring Diagram - Integrated Servo
-[[[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/IntegratedServoWiringDiagram.JPG]]
-(click to enlarge)](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/IntegratedServoWiringDiagram.JPG)
+[[[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/IntegratedServoWiringDiagram.jpg]]
+(click to enlarge)](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/IntegratedServoWiringDiagram.jpg)
 
 ## Wiring Notes
 * **DO NOT CONNECT THE HIGH-VOLTAGE AND LOW-VOLTAGE GROUNDS.**  The driver has optically-isolated inputs so a common ground between the motor system and the electronics is not necessary.  Having a common ground will cause issues with electrical interference and may cause safety concerns.
