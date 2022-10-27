@@ -22,9 +22,13 @@ Before you begin, you will want to configure your new TI LaunchPad board.  There
 # Wiring up the components
 This diagram shows how all of the components are wired together.  This is for illustration only.  Choose appropriate cables and connectors for your installation.  This diagram shows a three-phase hybrid servo.  Your servo or stepper system may be different.
 
-## Wiring Diagram
+## Wiring Diagram - Stepper/Servo
 [[[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/WiringDiagram.JPG]]
 (click to enlarge)](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/WiringDiagram.JPG)
+
+## Wiring Diagram - Integrated Servo
+[[[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/IntegratedServoWiringDiagram.JPG]]
+(click to enlarge)](https://raw.githubusercontent.com/clough42/electronic-leadscrew/master/docs/images/IntegratedServoWiringDiagram.JPG)
 
 ## Wiring Notes
 * **DO NOT CONNECT THE HIGH-VOLTAGE AND LOW-VOLTAGE GROUNDS.**  The driver has optically-isolated inputs so a common ground between the motor system and the electronics is not necessary.  Having a common ground will cause issues with electrical interference and may cause safety concerns.
