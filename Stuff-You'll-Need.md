@@ -3,6 +3,8 @@ The Clough42 Electronic Leadscrew is designed to be a maker-friendly DIY project
 # Standard parts
 Every installation uses these same parts, regardless of the lathe size, make and model.
 
+_\* This site contains affiliate links for which I may be compensated_
+
 | Part | Image | Notes | Sources |
 | ---- | :---: | ----- | ------- |
 | TI LaunchXL-F280049C | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/LaunchPad.jpg]] | Microcontroller that runs the firmware | [Digi-Key](https://www.digikey.com/products/en?keywords=launchXL-f280049c) <br> [Mouser](https://www.mouser.com/ProductDetail/Texas-Instruments/LAUNCHXL-F280049C?qs=%2Fha2pyFaduiQ7Z42YDZKD96PoKz5TP7aLzxYK7CP6c0N%252Bf5dH6BILNp2ihENIs9t) |
@@ -11,10 +13,10 @@ Every installation uses these same parts, regardless of the lathe size, make and
 | LED&KEY PC Board | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/LEDandKEY.jpg]] | Display and control panel <br> (Not needed if you purchased the above control panel kit.) | [eBay*](https://ebay.us/YUbQOY)|
 | 5VDC Power Supply | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/WallWart.jpg]] | 5VDC >1A power supply for controller <br> 5.5mm/2.1mm barrel connector center positive | [eBay*](https://ebay.to/2PVfs2e)  |
 
-_*These are affiliate links.  When you click one of these links and make a purchase, it helps to support projects like this one._
-
 # Lathe-Specific Parts
 These parts need to be chosen based on the lathe being converted.  **The parts listed here are the ones I chose for my Grizzly G0602 benchtop 10x22" lathe.**  You may need different components to provide the torque required for your lathe.
+
+_\* This site contains affiliate links for which I may be compensated_
 
 | Part | Image | Notes | Sources |
 | ---- | :---: | ----- | ------- |
@@ -22,8 +24,6 @@ These parts need to be chosen based on the lathe being converted.  **The parts l
 | Servo/Stepper Motor | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/EasyServoMotor.jpg]] | Servo/Stepper motor to drive the leadscrew.<br>I chose an integrated NEMA23 Servo<br>Choose a stepper or servo motor with enough torque and<br>speed capability for your lathe.<br>  Steppers run open-loop and cannot detect lost steps.<br>Servos typically have higher speed capability. | [StepperOnline*](https://bit.ly/37SctTB)|
 | Servo/Stepper Driver | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/Driver.jpg]] | Driver for your stepper or servo motor.<br>Since I'm using an integrated servo, the driver is built in.<br>If you use a stepper motor, consider a DSP-based digital driver.|  |
 | Servo/Stepper Power Supply| [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/PowerSupply.jpg]] | Power supply for your stepper/servo motor.<br>Choose a supply that provides the voltage and current<br>needed for your motor/driver combo.<br>I used a 48VDC supply for my servo.|  |
-
-_*These are affiliate links.  When you click one of these links and make a purchase, it helps to support projects like this one._
 
 # How to Choose
 You will need to determine what size and type of motor you need for your lathe.  This will be based on the size of lathe, the torque required to turn the leadscrew, and the maximum speed you will need to turn the leadscrew.
