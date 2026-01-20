@@ -14,7 +14,7 @@ Before you begin, you will want to configure your new TI LaunchPad board.  There
   * Move both S3 switches toward "QEP Select"
   * Move S4 away from "35/37 Route"
 * Remove the USB power jumpers (JP1/JP3/JP3) to isolate the USB port from the ELS power supplies
-* Remove the jumper JP9 if it is installed.  One user reported that it is now being installed at the factory on newer boards.
+* **Remove the jumper JP9** if it is installed.  One user reported that it is now being installed at the factory on newer boards.
 
 ## Switches and Jumpers
 [[[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/JumpersAndSwitches.JPG]]
