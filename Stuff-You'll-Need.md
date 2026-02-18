@@ -8,9 +8,8 @@ _\* This site contains affiliate links for which I may be compensated_
 | Part | Image | Notes | Sources |
 | ---- | :---: | ----- | ------- |
 | TI LaunchXL-F280049C | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/LaunchPad.jpg]] | Microcontroller that runs the firmware | [Digi-Key](https://www.digikey.com/products/en?keywords=launchXL-f280049c) <br> [Mouser](https://www.mouser.com/ProductDetail/Texas-Instruments/LAUNCHXL-F280049C?qs=%2Fha2pyFaduiQ7Z42YDZKD96PoKz5TP7aLzxYK7CP6c0N%252Bf5dH6BILNp2ihENIs9t) |
-| ELS Boost Interface Board | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/ELSBoost.jpg]] | Interface board for connecting everything | [eBay*](https://ebay.to/2WuLa7m)|
-| ELS Control Panel Kit | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/CPKit.jpg]] | Silkscreened control panel kit with 3D-printed buttons and assembly hardware. <br>  You don't need this kit if you want to buy the below PC board and make your own control panel. | [eBay*](https://ebay.to/31VMbKw)|
-| LED&KEY PC Board | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/LEDandKEY.jpg]] | Display and control panel <br> (Not needed if you purchased the above control panel kit.) | [eBay*](https://ebay.us/YUbQOY)|
+| ELS Boost Interface Board | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/ELSBoost.jpg]] | Interface board for connecting everything | [eBay*](https://ebay.us/uOVUpo)|
+| ELS Control Panel Kit | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/CPKit.jpg]] | Silkscreened control panel kit with 3D-printed buttons and assembly hardware. <br>  You don't need this kit if you want to buy the below PC board and make your own control panel. | [eBay*](https://ebay.us/yyeGIT)|
 | 5VDC Power Supply | [[https://github.com/clough42/electronic-leadscrew/blob/master/docs/images/Icons200/WallWart.jpg]] | 5VDC >1A power supply for controller <br> 5.5mm/2.1mm barrel connector center positive | [eBay*](https://ebay.to/2PVfs2e)  |
 
 # Lathe-Specific Parts
